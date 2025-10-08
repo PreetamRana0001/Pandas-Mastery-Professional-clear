@@ -1,0 +1,6 @@
+sum()
+mean()
+count()
+min()
+max()
+std()
